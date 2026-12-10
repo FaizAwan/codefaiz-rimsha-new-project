@@ -20,7 +20,7 @@ body {
 
 /* Typography */
 h1, h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', serif;
     color: #2c1b10;
 }
 
@@ -131,6 +131,35 @@ h2 {
     width: 100%;
     border-radius: 6px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Professional Makeup Brands */
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    justify-items: center;
+    margin-top: 2rem;
+}
+
+.brand {
+    text-align: center;
+}
+
+.brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 8px;
+    padding: 0.5rem;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.brand p {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #2c1b10;
 }
 
 /* Footer */
