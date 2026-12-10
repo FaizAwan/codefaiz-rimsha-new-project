@@ -1,2 +1,5 @@
-# codefaiz-rimsha-new-project
-New project by Rimsha
+# New project
+
+Built by **Rimsha** with CodeFaiz Studio.
+
+Live website: https://smartestdeveloper.tech/rimsha/new-project/
